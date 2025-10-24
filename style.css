@@ -1,0 +1,154 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+body {
+    background-image: url('World\ Map.svg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: "Poppins", sans-serif;
+    ;
+    }
+
+#container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 30px auto;
+    padding: 30px;
+    width: 60%;
+    height: 95%;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(3px);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    font-family: "Poppins", sans-serif;
+}
+h1 {
+    font-size: 30px;
+    color: #30d042;
+    text-align: center;
+    text-shadow: 1px 1px 2px black, 0 0 25px rgb(2, 83, 29), 0 0 5px rgb(1, 78, 33);
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: 4;
+
+}
+
+#header {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+#input {
+    background-color: rgba(247, 243, 251, 0.599);
+    border-radius: 20px;
+    border: 2px solid #79db09;
+    padding: 15px;
+    font-size: 20px;
+    opacity: 70%;
+}
+#input:focus {
+    background-color: white;
+}
+
+#when-where {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#city {
+    color: white;
+    font-size: 45px;
+    margin: 20px;
+}
+#date {
+    color: #FFF;
+    font-size: 24px;
+    font-weight: lighter;
+}
+#now {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#temperature {
+    color: #FFF;
+    font-size: 70px;
+    font-weight: normal;
+    text-shadow: 5px 10px black;
+    margin: 0;
+}
+#feelsLike {
+    color: #FFF;
+    font-size: 25px;
+    font-weight: lighter;
+    margin-bottom: 20px;
+  }
+  
+  #conditions {
+    color: #FFF;
+    font-size: 30px;
+    font-weight: normal;
+    font-style: italic;
+    margin-bottom: 20px;
+  }
+  
+  #variation {
+    color: #FFF;
+    font-size: 25px;
+    font-weight: lighter;
+  }
+
+  @media all and (max-width: 650px) {
+    #container {
+        margin: 20px auto;
+        padding: 10px;
+        width: 75%;
+    }
+
+    h1 {
+        font-size: 20px;
+        }
+        #header {
+        margin-top: 10px;    
+    }
+        #input {
+        border-radius: 10px;
+        padding: 7px;
+        font-size: 15px;
+    }
+       #city {
+        font-size: 20px;
+        margin: 10px;
+    } 
+    #date {
+        font-size: 14px;
+    }
+    #temperature {
+        font-size: 30px;
+        text-shadow: 2px 5px black;
+    }
+        #feelsLike {
+        font-size: 15px;
+        margin-bottom: 10px;
+      }
+      
+      #conditions {
+        font-size: 20px;
+        margin-bottom: 10px;
+      }
+         #variation {
+        font-size: 15px;
+      }
+  }
+    
